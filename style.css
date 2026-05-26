@@ -1,0 +1,90 @@
+body {
+  background-color: #ffffff;
+  color: #212529;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.navbar {
+  background-color: #f8b859 !important;
+}
+
+.navbar .btn {
+  color: #212529;
+  background-color: #ff9900;
+  border-color: #db8300;
+}
+
+.navbar .btn:hover {
+  background-color: #ff9f0f;
+}
+
+/* Card Styling */
+.card {
+  background-color: #ffffff;
+  border: 1px solid #f8b859;
+}
+
+.card-title {
+  color: #212529;
+}
+
+/* Table Styling */
+.table {
+  background-color: #ffffff;
+}
+
+/* Alert Styling */
+.alert {
+  background-color: #fff8e1;
+  border: 1px solid #f8b859;
+  color: #333;
+}
+
+/* Main Buttons */
+.btn-primary,
+.btn-warning,
+.btn-orange,
+.btn-outline-primary {
+  background-color: #ff9800 !important;
+  border-color: #ff9800 !important;
+  color: #fff !important;
+}
+
+.btn-primary:hover,
+.btn-warning:hover,
+.btn-orange:hover,
+.btn-outline-primary:hover {
+  background-color: #fb8c00 !important;
+  border-color: #fb8c00 !important;
+  color: #fff !important;
+}
+
+/* Outline Style */
+.btn-outline-warning,
+.btn-outline-orange {
+  color: #ff9800 !important;
+  border-color: #ff9800 !important;
+  background-color: transparent !important;
+}
+
+.btn-outline-warning:hover,
+.btn-outline-orange:hover {
+  background-color: #ff9800 !important;
+  color: #fff !important;
+}
+
+/* Link Buttons */
+.btn-link {
+  color: #b97309;
+}
+
+.btn-link:hover {
+  color: #fb8c00;
+}
+
+/* Text Color Override */
+.text-primary,
+.text-warning,
+.text-orange {
+  color: #ff9800 !important;
+}
